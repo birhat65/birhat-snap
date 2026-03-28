@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birhat Snapchat Viewer</title>
+  <meta name="description" content="Birhat Snapchat Viewer - public Snapchat profillerini, stories ve videoları mobil uyumlu premium arayüzle gösterir." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="keywords" content="birhat snapchat, snapchat viewer, public snapchat profile, birhat snap" />
+  <meta property="og:title" content="Birhat Snapchat Viewer" />
+  <meta property="og:description" content="Mobil uyumlu, karanlık temalı, public Snapchat profil görüntüleyici." />
+  <meta property="og:image" content="/hero-bg.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="/hero-bg.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-fx"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <header class="topbar shell">
+    <a href="#hero" class="brand">
+      <span class="brand-avatar"><img src="/hero-bg.png" alt="Birhat görseli" /></span>
+      <span class="brand-text">
+        <span class="eyebrow">BIRHAT SNAPCHAT</span>
+        <strong>Birhat Snapchat Viewer</strong>
+      </span>
+    </a>
+
+    <nav class="nav">
+      <a href="#search">Ara</a>
+      <a href="#results">Profil</a>
+      <a href="#visitorStats">İstatistik</a>
+    </nav>
+  </header>
+
+  <main class="shell page">
+    <section id="hero" class="hero card reveal">
+      <div class="hero-copy">
+        <span class="pill">Premium Dark UI</span>
+        <h1>Snapchat kullanıcı adı yaz, public profil, story ve videolar tek yerde görünsün.</h1>
+        <p>
+          Bu sürüm daha şık, telefonda daha düzenli ve sonuç odaklı tasarlandı. Public profil bulunduğunda profil fotoğrafı,
+          takipçi sayısı, public stories ve public video bölümü aşağıda açılır. Canlı ve gerçek sonuçlar için resmi Snap erişimi gerekir.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#search">Şimdi Ara</a>
+          <a class="btn btn-secondary" id="discordInviteBtn" href="https://discord.gg/v24yxhDADK" target="_blank" rel="noreferrer">Discord Sunucuma Katıl</a>
+        </div>
+
+        <div class="hero-points">
+          <div class="point"><strong>Mobil uyumlu</strong><span>Telefon, tablet, PC</span></div>
+          <div class="point"><strong>Public içerik</strong><span>Profil, story, video</span></div>
+          <div class="point"><strong>Tek Discord butonu</strong><span>Daha temiz görünüm</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-frame">
+          <img src="/hero-bg.png" alt="Birhat arka plan görseli" />
+          <div class="art-shade"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visitorStats" class="stats-grid reveal">
+      <article class="mini-stat card">
+        <span class="mini-label">Site ziyaretçisi</span>
+        <strong id="visitorCount">0</strong>
+        <p>Bu sayaç sunucu açıldıktan sonra gelen benzersiz ziyaretleri gösterir.</p>
+      </article>
+      <article class="mini-stat card">
+        <span class="mini-label">Durum</span>
+        <strong id="modeBadge">Demo</strong>
+        <p id="modeText">Gerçek public sonuçlar için resmi Snap erişimi gerekir.</p>
+      </article>
+    </section>
+
+    <section id="search" class="search card reveal">
+      <div class="section-head">
+        <div>
+          <span class="pill soft">Snap Search</span>
+          <h2>Snapchat adı yaz, profili getir</h2>
+        </div>
+        <p>Profil adı veya kullanıcı adı gir. Profil fotoğrafı, takipçi sayısı, public stories ve public videolar aşağıda gösterilir.</p>
+      </div>
+
+      <form id="searchForm" class="search-form">
+        <input id="query" name="query" type="text" placeholder="Username or link: " autocomplete="off" required />
+        <button type="submit" class="btn btn-primary">Profili Bul</button>
+      </form>
+
+      <div class="helper-row">
+        <span class="helper">Not: Gerçek takipçi, story ve video verileri sadece public profile ve resmi API erişimi varsa gelir.</span>
+        <button type="button" id="shareSiteBtn" class="btn btn-secondary btn-small">Siteyi Paylaş</button>
+      </div>
+    </section>
+
+    <section id="status"></section>
+    <section id="results" class="reveal"></section>
+    <section id="contentArea" class="reveal"></section>
+  </main>
+
+  <div id="mediaModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-panel card">
+      <button id="closeModalBtn" class="modal-close" type="button" aria-label="Kapat">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
